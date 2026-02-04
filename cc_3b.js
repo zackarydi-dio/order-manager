@@ -45,6 +45,7 @@ inventory.push({
 const removedProduct = inventory.pop();
 console.log(`Removed product: ${removedProduct.name}`);
 
+// Update price and stock
 inventory[0].price = 17.99; // Sale price
 inventory[3].stock += 10;   // Restock
 
@@ -102,9 +103,11 @@ const totalInventoryValue = inventory.reduce((sum, product) => {
 
 console.log(`Total Inventory Value: $${totalInventoryValue.toFixed(2)}`);
 
+// Low-stock items
 const lowStockItems = inventory.filter(product => product.stock <= 5);
 console.log("Low Stock Items:", lowStockItems);
 
+// Price list
 const priceList = inventory.map(product => {
   return `${product.sku} — $${product.price.toFixed(2)}`;
 });
