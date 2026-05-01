@@ -1,35 +1,42 @@
 # Order Fulfillment Manager
 
-A simple JavaScript-based order fulfillment manager demonstrating inventory modeling, stock updates, order processing, and reporting.
+A polished JavaScript inventory and order management demo built for the course portfolio. This project models product inventory, processes customer orders, updates stock levels, and generates useful business insights.
 
 ## Project Overview
 
-This project includes a minimal static web page and a JavaScript module that:
+This repository includes a static demo page and a standalone JavaScript file that together show:
 
-- models an inventory of products with SKU, name, price, and stock
-- updates inventory data by adding, removing, and modifying products
-- processes orders while validating stock availability
-- calculates order totals and updates inventory levels
-- generates summary reports such as total inventory value and low-stock items
+- product inventory modeling with SKU, price, and stock
+- inventory maintenance through add/remove/update actions
+- order validation, fulfillment, and total calculation
+- inventory reporting such as total value and low-stock alerts
 
-## Files
+## Technologies Used
 
-- `index.html` — entry point for the demo page
-- `cc_3b.js` — main JavaScript logic for inventory and order management
+- HTML
+- JavaScript (ES6+)
 
 ## How to Run
 
 1. Open `index.html` in a web browser.
-2. Open the browser developer console to view the inventory output and order processing logs.
+2. The page displays inventory data and order processing status.
+3. Open the browser developer console for the same output plus debug logs.
 
-## Features
+## What I Learned
 
-- Inventory creation and display
-- Inventory modification (add, remove, update)
-- Order validation and fulfillment
-- Low-stock reporting
-- Total inventory valuation
+- how to structure a simple inventory system with reusable functions
+- how to validate orders before committing inventory changes
+- how to generate business reports from product data
+- how to improve code readability with better naming and comments
 
-## Notes
+## Files
 
-This is a demonstration project intended for learning and practice. It uses plain JavaScript and does not require a build process or external dependencies.
+- `index.html` — demo page for the project
+- `cc_3b.js` — core JavaScript logic for inventory and order management
+
+## Improvements Made
+
+- refactored JavaScript into reusable functions
+- added browser output and console fallback support
+- improved variable naming and in-code documentation
+- updated README for polish and interview readiness
